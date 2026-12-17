@@ -31,7 +31,7 @@ I am a first-year Ph.D. candidate in Computer Science at the **Hong Kong Univers
 
 ## Publications
 
-I have published the following papers (my name is bolded; first-author papers are noted). The complete list is also available on the [Publications](/publications/) page and on [Google Scholar](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate).
+I have published the following papers (my name is bolded; first-author papers are noted). The complete list is also available on the [Publications]({{ site.baseurl }}/publications/) page and on [Google Scholar](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate).
 
 - **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** — arXiv, 2025. **Junteng Liu** (first author), Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He.
 - **On the Perception Bottleneck of VLMs for Chart Understanding** — arXiv, 2025. **Junteng Liu** (first author), Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He.
