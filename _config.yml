@@ -3,8 +3,8 @@ title: "Junteng Liu"
 title_separator: "-"
 name: "Junteng Liu"
 description: "Junteng Liu's academic homepage"
-url: https://CockatooPortico.github.io/LJT-Homepage
-baseurl: ""
+url: https://CockatooPortico.github.io
+baseurl: "/LJT-Homepage"
 repository: "CockatooPortico/LJT-Homepage"
 
 author:
